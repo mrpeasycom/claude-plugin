@@ -9,10 +9,10 @@
     "url": "https://www.mrpeasy.com"
   },
   "homepage": "https://www.mrpeasy.com",
-  "repository": "https://github.com/mrpeasycom/ai-plugins",
+  "repository": "https://github.com/mrpeasycom/claude-plugin",
   "license": "MIT",
   "keywords": ["mrpeasy", "erp", "mrp", "manufacturing", "inventory", "production-planning", "purchasing", "sales-orders"],
-  "documentationUrl": "https://github.com/mrpeasycom/ai-plugins/tree/main/plugins/mrpeasy#readme",
+  "documentationUrl": "https://github.com/mrpeasycom/claude-plugin#readme",
   "supportUrl": "https://www.mrpeasy.com/contact-us/",
   "privacyPolicyUrl": "https://www.mrpeasy.com/privacy-policy/",
   "termsOfServiceUrl": "https://www.mrpeasy.com/terms/"

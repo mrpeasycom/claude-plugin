@@ -2,8 +2,8 @@
 
 Ask questions about your [MRPeasy](https://www.mrpeasy.com) account in plain language: which customer
 orders are late, what is running low in stock, which manufacturing orders are in progress, what is
-still waiting on a purchase order. The plugin connects your AI assistant to MRPeasy's own MCP server
-and adds a skill that teaches the model how to read MRPeasy data.
+still waiting on a purchase order. The plugin connects Claude to MRPeasy's own MCP server and adds a
+skill that teaches Claude how to read MRPeasy data.
 
 ## What it can answer
 
@@ -27,22 +27,12 @@ Access is **read-only**. The plugin cannot create, change or delete anything in 
 **Claude Code**
 
 ```
-/plugin marketplace add mrpeasycom/ai-plugins
+/plugin marketplace add mrpeasycom/claude-plugin
 /plugin install mrpeasy@mrpeasy
 ```
 
-**Codex**
-
-```
-codex plugin marketplace add mrpeasycom/ai-plugins
-codex plugin add mrpeasy@mrpeasy
-```
-
-**Claude apps and ChatGPT:** install MRPeasy from the app's plugin directory, then connect it and sign
-in with your MRPeasy account.
-
-**Antigravity:** install MRPeasy from the Marketplace (Customizations → Marketplace in the app, or `/plugin` in
-the CLI), then sign in with your MRPeasy account when it connects.
+**Claude apps:** install MRPeasy from the app's plugin directory, then connect it and sign in with
+your MRPeasy account.
 
 ## Example questions
 
@@ -54,8 +44,8 @@ the CLI), then sign in with your MRPeasy account when it connects.
 ## Privacy and support
 
 The plugin sends your questions' tool calls to MRPeasy at `app.mrpeasy.com` and returns the results to
-your AI assistant. See the [MRPeasy privacy policy](https://www.mrpeasy.com/privacy-policy/) and
-[terms](https://www.mrpeasy.com/terms/). An MRPeasy administrator can see and revoke connected AI apps
+Claude. See the [MRPeasy privacy policy](https://www.mrpeasy.com/privacy-policy/) and
+[terms](https://www.mrpeasy.com/terms/). An MRPeasy administrator can see and revoke Claude's access
 in MRPeasy.
 
 Questions or problems: [contact MRPeasy](https://www.mrpeasy.com/contact-us/) or write to
