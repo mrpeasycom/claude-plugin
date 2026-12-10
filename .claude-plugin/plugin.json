@@ -1,0 +1,19 @@
+{
+  "name": "mrpeasy",
+  "displayName": "MRPeasy",
+  "version": "1.0.0",
+  "description": "Read-only access to your MRPeasy manufacturing ERP account through MRPeasy's MCP server: customer orders, inventory and low stock, purchase orders, manufacturing orders, BOMs and routings, shipments, invoices and reports. Sign in with your MRPeasy account; you see only what your MRPeasy user rights allow.",
+  "author": {
+    "name": "MRPeasy",
+    "email": "hello@mrpeasy.com",
+    "url": "https://www.mrpeasy.com"
+  },
+  "homepage": "https://www.mrpeasy.com",
+  "repository": "https://github.com/mrpeasycom/ai-plugins",
+  "license": "MIT",
+  "keywords": ["mrpeasy", "erp", "mrp", "manufacturing", "inventory", "production-planning", "purchasing", "sales-orders"],
+  "documentationUrl": "https://github.com/mrpeasycom/ai-plugins/tree/main/plugins/mrpeasy#readme",
+  "supportUrl": "https://www.mrpeasy.com/contact-us/",
+  "privacyPolicyUrl": "https://www.mrpeasy.com/privacy-policy/",
+  "termsOfServiceUrl": "https://www.mrpeasy.com/terms/"
+}
